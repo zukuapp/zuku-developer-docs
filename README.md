@@ -1,7 +1,7 @@
 <!-- BEGIN ZUKU OFFICIAL BRAND -->
 <!-- markdownlint-disable MD033 MD041 -->
 <p align="center">
-  <a href="https://docs.zuzunza.com/">
+  <a href="https://zuku.kr/">
     <picture>
       <source media="(prefers-color-scheme: dark)"
         srcset="docs/branding/zuku-logo-dark.png">
@@ -14,9 +14,21 @@
 <!-- markdownlint-enable MD033 MD041 -->
 <!-- END ZUKU OFFICIAL BRAND -->
 
-# ZUKU Developer Docs
+<!-- markdownlint-disable MD013 MD033 -->
+<p align="center">
+  <a href="https://zuku.kr/w/updates"><img alt="ZUKU 엔진 Shizuku III" src="https://img.shields.io/badge/ZUKU-Shizuku%20III-00BCF2"></a>
+  <img alt="CoreEngine XP" src="https://img.shields.io/badge/CoreEngine-XP-EC008C">
+  <a href="CHANGELOG.md"><img alt="버전 v27.26102701" src="https://img.shields.io/badge/version-v27.26102701-FFD600"></a>
+</p>
+<p align="center">
+  <a href="https://zuku.kr/">ZUKU</a> ·
+  <a href="https://docs.zuzunza.com/">개발 문서</a> ·
+  <a href="https://zuku.kr/w/updates">업데이트</a> ·
+  <a href="https://github.com/zukuapp/.github/blob/main/docs/repository-map.md">저장소 지도</a>
+</p>
+<!-- markdownlint-enable MD013 MD033 -->
 
-![version](https://img.shields.io/badge/version-v27.26102701-informational)
+# ZUKU Developer Docs
 
 [한국어 문서](https://docs.zuzunza.com/) · [English documentation](https://docs.zuzunza.com/en/) · [ZUKU CLI source](https://github.com/zukuapp/zukujs-cli)
 
@@ -25,6 +37,10 @@
 ZUKU 개발 문서의 공개 소스입니다. 한국어 27페이지와 영어 27페이지, 공통 테마, 검색·내비게이션, 로컬 글꼴과 플레이 가능한 게임 스타터를 포함합니다. `zuku`와 `zukujs`는 [동일한 CLI](docs/ko/cli/index.md)의 두 명령 이름입니다.
 
 This is the public source for ZUKU's developer documentation: 27 Korean pages, 27 English pages, a shared theme, search and navigation, local fonts, and playable game starters. `zuku` and `zukujs` are two command names for [the same CLI](docs/en/cli/index.md).
+
+[개발 문서 사이트](https://docs.zuzunza.com/)에는 게임 스크립트 언어 ZGIS의 문서도 있습니다. 이 저장소의 문서는 HTML5 게임, ZUKU CLI와 플랫폼 API를 다룹니다.
+
+The [documentation site](https://docs.zuzunza.com/en/) also covers ZGIS, the game scripting language. The pages in this repository cover HTML5 games, ZUKU CLI and the platform API.
 
 원스토어 정식 출시 준비, 등록, 심사, 출시와 업데이트 절차는 [한국어 원스토어 배포 가이드](guides/ONEstore.ko.md)에 있습니다.
 
